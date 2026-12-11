@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T12:59:43Z",
+  "generated_at": "2026-12-11T13:52:51Z",
   "release": {
-    "tag_name": "v0.2.2",
-    "name": "CrowKit v0.2.2",
-    "published_at": "2026-12-11T12:59:18Z",
+    "tag_name": "v0.2.3",
+    "name": "CrowKit v0.2.3",
+    "published_at": "2026-12-11T13:52:26Z",
     "prerelease": false,
     "draft": false,
-    "html_url": "https://github.com/bntool/CrowKit/releases/tag/v0.2.2"
+    "html_url": "https://github.com/bntool/CrowKit/releases/tag/v0.2.3"
   },
   "installer": {
-    "name": "CrowKit-Setup-0.2.2.exe",
-    "size": 25073420,
-    "browser_download_url": "https://github.com/bntool/CrowKit/releases/download/v0.2.2/CrowKit-Setup-0.2.2.exe"
+    "name": "CrowKit-Setup-0.2.3.exe",
+    "size": 25074980,
+    "browser_download_url": "https://github.com/bntool/CrowKit/releases/download/v0.2.3/CrowKit-Setup-0.2.3.exe"
   }
 }
